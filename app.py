@@ -63,7 +63,7 @@ for zi in z:
 chart_data = [{"x": x[i], "y": y[i], "z": z[i], "color": colors[i], "Region": regions[i]} for i in range(num_points)]
 
 # 5. UI Layout Generation
-col1, col2 = st.columns()
+col1, col2 = st.columns(2)
 
 with col1:
     st.subheader("Anatomical 3D Deposition Mapping")
